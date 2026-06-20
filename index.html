@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leonardo da Vinci - Flash Cards Acessíveis</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Obras de Leonardo da Vinci</h1>
+<p>Clique nos cartões para ver a história da obra. Use os botões para ouvir a audiodescrição.</p>
+</header>
+
+<div class="container">
+
+<div class="card" onclick="this.classList.toggle('flip')">
+<div class="card-inner">
+<div class="card-front">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Mona_Lisa.jpg" alt="Mona Lisa">
+<h2>Mona Lisa</h2>
+<button onclick="event.stopPropagation(); falar('Mona Lisa. Retrato pintado por Leonardo da Vinci entre 1503 e 1519. A obra é conhecida pelo sorriso enigmático da personagem.')">🔊 Audiodescrição</button>
+</div>
+<div class="card-back">
+<h2>História</h2>
+<p>Pintada entre 1503 e 1519, a Mona Lisa é considerada uma das obras mais famosas do mundo. Destaca-se pelo sorriso misterioso e pela técnica de sfumato.</p>
+</div>
+</div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('flip')">
+<div class="card-inner">
+<div class="card-front">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Cenacolo_vinciano.jpg" alt="A Última Ceia">
+<h2>A Última Ceia</h2>
+<button onclick="event.stopPropagation(); falar('A Última Ceia. Representa Jesus e seus discípulos durante a última refeição antes da crucificação.')">🔊 Audiodescrição</button>
+</div>
+<div class="card-back">
+<h2>História</h2>
+<p>Produzida entre 1495 e 1498, retrata o momento em que Jesus anuncia que será traído por um dos apóstolos.</p>
+</div>
+</div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('flip')">
+<div class="card-inner">
+<div class="card-front">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Lady_with_an_Ermine_-_Leonardo_da_Vinci.jpg" alt="Dama com Arminho">
+<h2>Dama com Arminho</h2>
+<button onclick="event.stopPropagation(); falar('Dama com Arminho. Retrato de Cecilia Gallerani segurando um arminho.')">🔊 Audiodescrição</button>
+</div>
+<div class="card-back">
+<h2>História</h2>
+<p>Pintada por volta de 1490, mostra Cecilia Gallerani. É considerada um dos retratos mais importantes do Renascimento.</p>
+</div>
+</div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('flip')">
+<div class="card-inner">
+<div class="card-front">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Leonardo_da_Vinci_-_Vitruvian_Man.jpg" alt="Homem Vitruviano">
+<h2>Homem Vitruviano</h2>
+<button onclick="event.stopPropagation(); falar('Homem Vitruviano. Desenho que representa as proporções ideais do corpo humano.')">🔊 Audiodescrição</button>
+</div>
+<div class="card-back">
+<h2>História</h2>
+<p>Criado por volta de 1490, tornou-se símbolo da relação entre arte, ciência e anatomia humana.</p>
+</div>
+</div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
